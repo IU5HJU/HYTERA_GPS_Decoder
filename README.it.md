@@ -143,3 +143,7 @@ Con trasmissioni costruite, messaggi letti su 12:
 - ETSI TS 102 361-1, lo standard DMR
 
 Lavoro di IU5HJU, sviluppato con l'aiuto di Claude (Anthropic).
+
+## Licenza
+
+[ISC](LICENSE), Copyright (c) 2026 IU5HJU Michele. dsd-fme mantiene la sua licenza; le tabelle dei codici in `dmr-ricevi.c` vengono da lì.

@@ -143,3 +143,7 @@ With synthetic transmissions, messages read out of 12:
 - ETSI TS 102 361-1, the DMR standard
 
 Work by IU5HJU, developed with the help of Claude (Anthropic).
+
+## License
+
+[ISC](LICENSE), Copyright (c) 2026 IU5HJU Michele. dsd-fme keeps its own license; the code tables in `dmr-ricevi.c` come from there.
