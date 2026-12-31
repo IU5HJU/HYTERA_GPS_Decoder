@@ -1,0 +1,6 @@
+__pycache__/
+*.wav
+*.iq
+posizioni.txt
+positions.txt
+/dmr-ricevi
