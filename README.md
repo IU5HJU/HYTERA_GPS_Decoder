@@ -144,6 +144,10 @@ With synthetic transmissions, messages read out of 12:
 
 Work by IU5HJU, developed with the help of Claude (Anthropic).
 
+## Support
+
+This software is free and open. If it is useful to you, you can support it with **[PayPal.Me](https://www.paypal.me/maccalampo)**. Support is entirely voluntary and gives no right to features or assistance.
+
 ## License
 
 [ISC](LICENSE), Copyright (c) 2026 IU5HJU Michele. dsd-fme keeps its own license; the code tables in `dmr-ricevi.c` come from there.

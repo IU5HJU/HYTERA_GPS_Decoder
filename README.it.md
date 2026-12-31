@@ -144,6 +144,10 @@ Con trasmissioni costruite, messaggi letti su 12:
 
 Lavoro di IU5HJU, sviluppato con l'aiuto di Claude (Anthropic).
 
+## Sostenere il progetto
+
+Il programma è libero e gratuito. Se ti è utile puoi sostenerlo con **[PayPal.Me](https://www.paypal.me/maccalampo)**. Il sostegno è del tutto volontario e non dà diritto a funzioni o assistenza.
+
 ## Licenza
 
 [ISC](LICENSE), Copyright (c) 2026 IU5HJU Michele. dsd-fme mantiene la sua licenza; le tabelle dei codici in `dmr-ricevi.c` vengono da lì.
