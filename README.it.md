@@ -16,6 +16,9 @@ Il lavoro nasce da [LoRa-Commander](https://github.com/IU5HJU/LoRa-Commander), c
 
 **Solo ricezione, e solo sulla propria rete o con il consenso di chi la gestisce.** Sono posizioni di persone: non vanno pubblicate. Le trasmissioni cifrate non si leggono.
 
+Questo lavoro è nato per leggere la posizione delle radio DMR Hytera **radioamatoriali**. La frequenza è libera: in caso di emergenza può essere usato anche per localizzare le radio di
+reti civili. Chi lo usa è tenuto a rispettare le norme in vigore e ad avere le autorizzazioni necessarie. **L'autore declina ogni responsabilità per l'uso che ne viene fatto.**
+
 ## Installare dsd-fme con la patch
 
 La patch si applica alla versione `7dd2a43` di dsd-fme (29 dicembre 2026). Su Raspberry Pi OS o Debian a 64 bit:
